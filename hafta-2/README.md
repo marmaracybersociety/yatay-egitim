@@ -32,3 +32,6 @@ Notlar, kulüp eğitimlerinde HackTheBox (HTB Academy) gibi kaynaklardan yararla
 ---
 
 *Marmara Siber Güvenlik Kulübü*
+
+*Notların hepsi üyemiz Menderes tarafından hazırlanmıştır.* 
+https://github.com/mndozkn - Kendisini buradan takip edebilirsiniz
